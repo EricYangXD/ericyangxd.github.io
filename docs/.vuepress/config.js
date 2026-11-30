@@ -95,7 +95,7 @@ module.exports = {
       },
       {
         title: "爬虫",
-        children: [{ title: "爬虫知识", path: "/handbook/Crawler/Index" }],
+        children: [{ title: "爬虫知识", path: "/handbook/Crawler/Crawl" }],
       },
       {
         title: "Android",
