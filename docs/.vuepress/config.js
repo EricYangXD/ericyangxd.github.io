@@ -94,6 +94,10 @@ module.exports = {
         children: [{ title: "AI Trainer", path: "/handbook/AI/AITrainer" }],
       },
       {
+        title: "爬虫",
+        children: [{ title: "爬虫知识", path: "/handbook/Crawler/Index" }],
+      },
+      {
         title: "Android",
         children: [
           {
