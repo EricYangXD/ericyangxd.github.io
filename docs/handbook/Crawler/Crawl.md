@@ -1,4 +1,3 @@
-```markdown
 ---
 title: 爬虫开发学习经验
 author: EricYangXD
@@ -1724,4 +1723,3 @@ Scrapy + Playwright + Pydantic + PostgreSQL + Redis + LLM
 
 > 传统爬虫负责稳定地获取和管理数据，AI 负责理解和处理复杂内容。  
 > 不要让 AI 替代所有基础设施，也不要为了追求速度而忽视合规、安全和目标网站的正常运行。
-```
